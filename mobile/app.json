@@ -48,7 +48,13 @@
           "project": "ecommerce-tut",
           "organization": "codesistency-gs"
         }
-      ]
+      ],
+      "@sentry/react-native",
+      "@stripe/stripe-react-native",
+      "expo-font",
+      "expo-image",
+      "expo-secure-store",
+      "expo-web-browser"
     ],
     "experiments": {
       "typedRoutes": true,
